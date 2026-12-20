@@ -111,4 +111,4 @@ bg        = #f4f6fe (light) / #1c2145 (dark)
 
 ## 许可
 
-MIT
+[MITNC-1.0](./LICENSE)
